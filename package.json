@@ -1,0 +1,23 @@
+{
+  "name": "rea-anti-bla",
+  "version": "1.0.0",
+  "description": "Full-spectrum Anti-BLA & Anti-Obfuscation MCP Proxy and Cleaner Suite for REA (Reverse Engineer Anything) on Windows & POSIX",
+  "type": "module",
+  "bin": {
+    "rea-clean": "./src/cli.ts"
+  },
+  "scripts": {
+    "proxy": "bun run src/mcp-proxy.ts",
+    "cli": "bun run src/cli.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "acorn": "^8.14.0",
+    "acorn-walk": "^8.3.4",
+    "astring": "^1.9.0",
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
